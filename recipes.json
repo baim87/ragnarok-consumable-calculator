@@ -1,0 +1,884 @@
+{
+  "coldproof_potion": {
+    "id": 12119,
+    "name": "Coldproof Potion",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 1093, "name": "Empty Potion Bottle", "amount": 1 },
+      { "id": 717, "name": "Blue Gemstone", "amount": 1 },
+      { "id": 950, "name": "Heart of Mermaid", "amount": 3 }
+    ]
+  },
+  "thunderproof_potion": {
+    "id": 12121,
+    "name": "Thunderproof Potion",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 1093, "name": "Empty Potion Bottle", "amount": 1 },
+      { "id": 717, "name": "Blue Gemstone", "amount": 1 },
+      { "id": 1057, "name": "Moth Dust", "amount": 3 }
+    ]
+  },
+  "earthproof_potion": {
+    "id": 12120,
+    "name": "Earthproof Potion",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 1093, "name": "Empty Potion Bottle", "amount": 1 },
+      { "id": 715, "name": "Yellow Gemstone", "amount": 1 },
+      { "id": 7126, "name": "Large Jellopy", "amount": 2 }
+    ]
+  },
+  "fireproof_potion": {
+    "id": 12118,
+    "name": "Fireproof Potion",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 1093, "name": "Empty Potion Bottle", "amount": 1 },
+      { "id": 716, "name": "Red Gemstone", "amount": 1 },
+      { "id": 1012, "name": "Frill", "amount": 2 }
+    ]
+  },
+  "red_potion": {
+    "id": 501,
+    "name": "Red Potion",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 1093, "name": "Empty Potion Bottle", "amount": 1 },
+      { "id": 507, "name": "Red Herb", "amount": 1 }
+    ]
+  },
+  "yellow_potion": {
+    "id": 503,
+    "name": "Yellow Potion",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 1093, "name": "Empty Potion Bottle", "amount": 1 },
+      { "id": 508, "name": "Yellow Herb", "amount": 1 }
+    ]
+  },
+  "white_potion": {
+    "id": 504,
+    "name": "White Potion",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 1093, "name": "Empty Potion Bottle", "amount": 1 },
+      { "id": 509, "name": "White Herb", "amount": 1 }
+    ]
+  },
+  "blue_potion": {
+    "id": 505,
+    "name": "Blue Potion",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 1093, "name": "Empty Potion Bottle", "amount": 1 },
+      { "id": 510, "name": "Blue Herb", "amount": 1 },
+      { "id": 911, "name": "Scell", "amount": 1 }
+    ]
+  },
+  "anodyne": {
+    "id": 605,
+    "name": "Anodyne",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 713, "name": "Empty Bottle", "amount": 1 },
+      { "id": 970, "name": "Alcohol", "amount": 1 },
+      { "id": 708, "name": "Ment", "amount": 1 }
+    ]
+  },
+  "aloevera": {
+    "id": 606,
+    "name": "Aloevera",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 713, "name": "Empty Bottle", "amount": 1 },
+      { "id": 518, "name": "Honey", "amount": 1 },
+      { "id": 704, "name": "Aloe", "amount": 1 }
+    ]
+  },
+  "embryo": {
+    "id": 7142,
+    "name": "Embryo",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 7141, "name": "Morning Dew of Yggdrasil", "amount": 1 },
+      { "id": 7140, "name": "Seed of Life", "amount": 1 },
+      { "id": 7143, "name": "Glass Tube", "amount": 1 }
+    ]
+  },
+  "homunculus_supplement": {
+    "id": 100371,
+    "name": "Homunculus Supplement",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 7140, "name": "Seed of Life", "amount": 1 },
+      { "id": 508, "name": "Yellow Herb", "amount": 1 },
+      { "id": 713, "name": "Empty Bottle", "amount": 1 }
+    ]
+  },
+  "red_slim_potion": {
+    "id": 545,
+    "name": "Red Slim Potion",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 1092, "name": "Empty Test Tube", "amount": 1 },
+      { "id": 501, "name": "Red Potion", "amount": 1 },
+      { "id": 952, "name": "Cactus Needle", "amount": 1 }
+    ]
+  },
+  "yellow_slim_potion": {
+    "id": 546,
+    "name": "Yellow Slim Potion",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 1092, "name": "Empty Test Tube", "amount": 1 },
+      { "id": 503, "name": "Yellow Potion", "amount": 1 },
+      { "id": 1017, "name": "Mole Whiskers", "amount": 1 }
+    ]
+  },
+  "white_slim_potion": {
+    "id": 547,
+    "name": "White Slim Potion",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 1092, "name": "Empty Test Tube", "amount": 1 },
+      { "id": 504, "name": "White Potion", "amount": 1 },
+      { "id": 1061, "name": "Witch Starsand", "amount": 1 }
+    ]
+  },
+  "alcohol": {
+    "id": 970,
+    "name": "Alcohol",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 1092, "name": "Empty Test Tube", "amount": 1 },
+      { "id": 713, "name": "Empty Bottle", "amount": 1 },
+      { "id": 905, "name": "Stem", "amount": 5 },
+      { "id": 7033, "name": "Poison Spore", "amount": 5 }
+    ]
+  },
+  "bottle_grenade": {
+    "id": 7135,
+    "name": "Bottle Grenade",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 713, "name": "Empty Bottle", "amount": 1 },
+      { "id": 1059, "name": "Fabric", "amount": 1 },
+      { "id": 970, "name": "Alcohol", "amount": 1 }
+    ]
+  },
+  "acid_bottle": {
+    "id": 7136,
+    "name": "Acid Bottle",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 713, "name": "Empty Bottle", "amount": 1 },
+      { "id": 929, "name": "Immortal Heart", "amount": 1 }
+    ]
+  },
+  "glistening_coat": {
+    "id": 7139,
+    "name": "Glistening Coat",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 713, "name": "Empty Bottle", "amount": 1 },
+      { "id": 950, "name": "Heart of Mermaid", "amount": 1 },
+      { "id": 1044, "name": "Zenorc's Fang", "amount": 1 },
+      { "id": 970, "name": "Alcohol", "amount": 1 }
+    ]
+  },
+  "marine_sphere_bottle": {
+    "id": 7138,
+    "name": "Marine Sphere Bottle",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 713, "name": "Empty Bottle", "amount": 1 },
+      { "id": 1050, "name": "Tendon", "amount": 1 },
+      { "id": 1051, "name": "Detonator", "amount": 1 }
+    ]
+  },
+  "plant_bottle": {
+    "id": 7137,
+    "name": "Plant Bottle",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 713, "name": "Empty Bottle", "amount": 1 },
+      { "id": 1032, "name": "Maneater Blossom", "amount": 2 }
+    ]
+  },
+  "thorn_plant_seed": {
+    "id": 6210,
+    "name": "Thorn Plant Seed",
+    "craftYield": 1,
+    "materials": [
+      { "id": 576, "name": "Prickly Fruit", "amount": 10 }
+    ]
+  },
+  "blood_sucker_plant_seed": {
+    "id": 6211,
+    "name": "Blood Sucker Plant Seed",
+    "craftYield": 1,
+    "materials": [
+      { "id": 1033, "name": "Maneater Root", "amount": 10 }
+    ]
+  },
+  "bomb_mushroom_spore": {
+    "id": 6212,
+    "name": "Bomb Mushroom Spore",
+    "craftYield": 1,
+    "materials": [
+      { "id": 921, "name": "Mushroom Spore", "amount": 10 },
+      { "id": 7033, "name": "Poison Spore", "amount": 5 },
+      { "id": 6244, "name": "Gun Powder", "amount": 2 }
+    ]
+  },
+  "enriched_white_potion_z": {
+    "id": 12428,
+    "name": "Enriched White PotionZ",
+    "craftYield": 1,
+    "materials": [
+      { "id": 1092, "name": "Empty Test Tube", "amount": 10 },
+      { "id": 504, "name": "White Potion", "amount": 20 },
+      { "id": 509, "name": "White Herb", "amount": 10 },
+      { "id": 970, "name": "Alcohol", "amount": 1 }
+    ]
+  },
+  "vitata500": {
+    "id": 12436,
+    "name": "Vitata500",
+    "craftYield": 1,
+    "materials": [
+      { "id": 1092, "name": "Empty Test Tube", "amount": 10 },
+      { "id": 514, "name": "Grape", "amount": 10 },
+      { "id": 518, "name": "Honey", "amount": 10 },
+      { "id": 510, "name": "Blue Herb", "amount": 10 }
+    ]
+  },
+  "enrich_celermine_juice": {
+    "id": 12437,
+    "name": "Enrich Celermine Juice",
+    "craftYield": 1,
+    "materials": [
+      { "id": 1092, "name": "Empty Test Tube", "amount": 10 },
+      { "id": 645, "name": "Concentration Potion", "amount": 5 },
+      { "id": 656, "name": "Awakening Potion", "amount": 5 },
+      { "id": 7455, "name": "Spicy Sauce", "amount": 5 }
+    ]
+  },
+  "cure_free": {
+    "id": 12475,
+    "name": "Cure Free",
+    "craftYield": 1,
+    "materials": [
+      { "id": 1092, "name": "Empty Test Tube", "amount": 10 },
+      { "id": 525, "name": "Panacea", "amount": 5 },
+      { "id": 511, "name": "Green Herb", "amount": 20 },
+      { "id": 522, "name": "Mastela Fruit", "amount": 1 },
+      { "id": 610, "name": "Yggdrasil Leaf", "amount": 1 }
+    ]
+  },
+  "hp_increase_potion_small": {
+    "id": 12422,
+    "name": "HP Increase Potion (Small)",
+    "craftYield": 1,
+    "materials": [
+      { "id": 713, "name": "Empty Bottle", "amount": 10 },
+      { "id": 528, "name": "Monster's Feed", "amount": 5 },
+      { "id": 509, "name": "White Herb", "amount": 5 },
+      { "id": 7455, "name": "Spicy Sauce", "amount": 1 }
+    ]
+  },
+  "hp_increase_potion_medium": {
+    "id": 12423,
+    "name": "HP Increase Potion (Medium)",
+    "craftYield": 1,
+    "materials": [
+      { "id": 713, "name": "Empty Bottle", "amount": 10 },
+      { "id": 509, "name": "White Herb", "amount": 10 },
+      { "id": 508, "name": "Yellow Herb", "amount": 10 },
+      { "id": 7455, "name": "Spicy Sauce", "amount": 1 }
+    ]
+  },
+  "hp_increase_potion_large": {
+    "id": 12424,
+    "name": "HP Increase Potion (Large)",
+    "craftYield": 1,
+    "materials": [
+      { "id": 713, "name": "Empty Bottle", "amount": 10 },
+      { "id": 509, "name": "White Herb", "amount": 15 },
+      { "id": 522, "name": "Mastela Fruit", "amount": 3 },
+      { "id": 523, "name": "Holy Water", "amount": 1 },
+      { "id": 7455, "name": "Spicy Sauce", "amount": 1 }
+    ]
+  },
+  "sp_increase_potion_small": {
+    "id": 12425,
+    "name": "SP Increase Potion (Small)",
+    "craftYield": 1,
+    "materials": [
+      { "id": 713, "name": "Empty Bottle", "amount": 10 },
+      { "id": 568, "name": "Lemon", "amount": 10 },
+      { "id": 514, "name": "Grape", "amount": 10 },
+      { "id": 7453, "name": "Sweet Sauce", "amount": 1 }
+    ]
+  },
+  "sp_increase_potion_medium": {
+    "id": 12426,
+    "name": "SP Increase Potion (Medium)",
+    "craftYield": 1,
+    "materials": [
+      { "id": 713, "name": "Empty Bottle", "amount": 10 },
+      { "id": 518, "name": "Honey", "amount": 10 },
+      { "id": 510, "name": "Blue Herb", "amount": 10 },
+      { "id": 7453, "name": "Sweet Sauce", "amount": 1 }
+    ]
+  },
+  "sp_increase_potion_large": {
+    "id": 12427,
+    "name": "SP Increase Potion (Large)",
+    "craftYield": 1,
+    "materials": [
+      { "id": 713, "name": "Empty Bottle", "amount": 10 },
+      { "id": 526, "name": "Royal Jelly", "amount": 10 },
+      { "id": 510, "name": "Blue Herb", "amount": 15 },
+      { "id": 7453, "name": "Sweet Sauce", "amount": 1 }
+    ]
+  },
+  "golden_x": {
+    "id": 100231,
+    "name": "Golden X",
+    "craftYield": 1,
+    "materials": [
+      { "id": 607, "name": "Yggdrasil Berry", "amount": 10 },
+      { "id": 969, "name": "Gold", "amount": 5 },
+      { "id": 1092, "name": "Empty Test Tube", "amount": 10 }
+    ]
+  },
+  "red_herb_activator": {
+    "id": 100232,
+    "name": "Red Herb Activator",
+    "craftYield": 1,
+    "materials": [
+      { "id": 608, "name": "Yggdrasil Seed", "amount": 5 },
+      { "id": 507, "name": "Red Herb", "amount": 45 },
+      { "id": 1092, "name": "Empty Test Tube", "amount": 10 }
+    ]
+  },
+  "blue_herb_activator": {
+    "id": 100233,
+    "name": "Blue Herb Activator",
+    "craftYield": 1,
+    "materials": [
+      { "id": 608, "name": "Yggdrasil Seed", "amount": 5 },
+      { "id": 510, "name": "Blue Herb", "amount": 15 },
+      { "id": 1092, "name": "Empty Test Tube", "amount": 10 }
+    ]
+  },
+  "concentrated_golden_syrup_potion": {
+    "id": 1100005,
+    "name": "Concentrated Golden Syrup Potion",
+    "craftYield": 1,
+    "materials": [
+      { "id": 11623, "name": "White Syrup", "amount": 10 },
+      { "id": 11622, "name": "Yellow Syrup", "amount": 10 },
+      { "id": 1093, "name": "Empty Potion Bottle", "amount": 5 },
+      { "id": 1092, "name": "Empty Test Tube", "amount": 10 }
+    ]
+  },
+  "concentrated_red_syrup_potion": {
+    "id": 1100003,
+    "name": "Concentrated Red Syrup Potion",
+    "craftYield": 1,
+    "materials": [
+      { "id": 11621, "name": "Red Syrup", "amount": 15 },
+      { "id": 1093, "name": "Empty Potion Bottle", "amount": 5 },
+      { "id": 1092, "name": "Empty Test Tube", "amount": 10 }
+    ]
+  },
+  "concentrated_blue_syrup_potion": {
+    "id": 1100004,
+    "name": "Concentrated Blue Syrup Potion",
+    "craftYield": 1,
+    "materials": [
+      { "id": 11624, "name": "Blue Syrup", "amount": 15 },
+      { "id": 1093, "name": "Empty Potion Bottle", "amount": 5 },
+      { "id": 1092, "name": "Empty Test Tube", "amount": 10 }
+    ]
+  },
+  "savaged_bbq": {
+    "id": 12429,
+    "name": "Savage BBQ",
+    "craftYield": 1,
+    "materials": [
+      { "id": 6248, "name": "Chowder Jar", "amount": 1 },
+      { "id": 6250, "name": "Cooking Skewer", "amount": 1 },
+      { "id": 6251, "name": "Black Charcoal", "amount": 1 },
+      { "id": 6249, "name": "Savage Meat", "amount": 1 }
+    ]
+  },
+  "warg_blood_cocktail": {
+    "id": 12430,
+    "name": "Warg Blood Cocktail",
+    "craftYield": 1,
+    "materials": [
+      { "id": 6248, "name": "Chowder Jar", "amount": 1 },
+      { "id": 6253, "name": "Cold Ice", "amount": 2 },
+      { "id": 6252, "name": "Blood Of Wolf", "amount": 3 }
+    ]
+  },
+  "minor_brisket": {
+    "id": 12431,
+    "name": "Minor Brisket",
+    "craftYield": 1,
+    "materials": [
+      { "id": 6248, "name": "Chowder Jar", "amount": 1 },
+      { "id": 6255, "name": "Large Cookpot", "amount": 1 },
+      { "id": 6254, "name": "Beef Head", "amount": 2 }
+    ]
+  },
+  "siroma_icetea": {
+    "id": 12432,
+    "name": "Siroma Icetea",
+    "craftYield": 1,
+    "materials": [
+      { "id": 6248, "name": "Chowder Jar", "amount": 1 },
+      { "id": 6258, "name": "Comodo Tropical Fruit", "amount": 1 },
+      { "id": 6257, "name": "Ice Crystal", "amount": 2 },
+      { "id": 6256, "name": "Ice Piece", "amount": 3 }
+    ]
+  },
+  "drosera_herb_stew": {
+    "id": 12433,
+    "name": "Drosera Herb Stew",
+    "craftYield": 1,
+    "materials": [
+      { "id": 6248, "name": "Chowder Jar", "amount": 1 },
+      { "id": 6255, "name": "Large Cookpot", "amount": 1 },
+      { "id": 507, "name": "Red Herb", "amount": 3 },
+      { "id": 509, "name": "White Herb", "amount": 3 },
+      { "id": 510, "name": "Blue Herb", "amount": 3 },
+      { "id": 6259, "name": "Drosera Tentacle", "amount": 3 }
+    ]
+  },
+  "petite_tail_noodle": {
+    "id": 12434,
+    "name": "Petite Tail Noodle",
+    "craftYield": 1,
+    "materials": [
+      { "id": 6248, "name": "Chowder Jar", "amount": 1 },
+      { "id": 6262, "name": "Cool Gravy", "amount": 1 },
+      { "id": 6261, "name": "Fine Noodle", "amount": 1 },
+      { "id": 6260, "name": "Petite's Tail", "amount": 2 }
+    ]
+  },
+   "icicle_acid_bottle": {
+    "id": 1000279,
+    "name": "Icicle Acid Bottle",
+    "craftYield": 1,
+    "materials": [
+      { "id": 1000275, "name": "Beaker", "amount": 1 },
+      { "id": 7136, "name": "Acid Bottle", "amount": 1 },
+      { "id": 7135, "name": "Bottle Grenade", "amount": 1 },
+      { "id": 6361, "name": "Indigo Point", "amount": 2 }
+    ]
+  },
+  "earth_acid_bottle": {
+    "id": 1000277,
+    "name": "Earth Acid Bottle",
+    "craftYield": 1,
+    "materials": [
+      { "id": 1000275, "name": "Beaker", "amount": 1 },
+      { "id": 7136, "name": "Acid Bottle", "amount": 1 },
+      { "id": 7135, "name": "Bottle Grenade", "amount": 1 },
+      { "id": 6363, "name": "Lime Green Point", "amount": 2 }
+    ]
+  },
+  "gale_acid_bottle": {
+    "id": 1000278,
+    "name": "Gale Acid Bottle",
+    "craftYield": 1,
+    "materials": [
+      { "id": 1000275, "name": "Beaker", "amount": 1 },
+      { "id": 7136, "name": "Acid Bottle", "amount": 1 },
+      { "id": 7135, "name": "Bottle Grenade", "amount": 1 },
+      { "id": 6362, "name": "Yellow Wish Point", "amount": 2 }
+    ]
+  },
+  "flame_acid_bottle": {
+    "id": 1000276,
+    "name": "Flame Acid Bottle",
+    "craftYield": 1,
+    "materials": [
+      { "id": 1000275, "name": "Beaker", "amount": 1 },
+      { "id": 7136, "name": "Acid Bottle", "amount": 1 },
+      { "id": 7135, "name": "Bottle Grenade", "amount": 1 },
+      { "id": 6360, "name": "Scarlet Point", "amount": 2 }
+    ]
+  },
+  "advanced_coating_potion": {
+    "id": 1000280,
+    "name": "Advanced Coating Potion",
+    "craftYield": 1,
+    "materials": [
+      { "id": 1000275, "name": "Beaker", "amount": 1 },
+      { "id": 713, "name": "Empty Bottle", "amount": 5 },
+      { "id": 7139, "name": "Glistening Coat", "amount": 10 }
+    ]
+  },
+  "greater_plant_bottle": {
+    "id": 1000281,
+    "name": "Greater Plant Bottle",
+    "craftYield": 1,
+    "materials": [
+      { "id": 1000275, "name": "Beaker", "amount": 1 },
+      { "id": 7137, "name": "Plant Bottle", "amount": 10 },
+      { "id": 6217, "name": "Mandragora Flowerpot", "amount": 5 },
+      { "id": 6210, "name": "Thorn Plant Seed", "amount": 2 },
+      { "id": 6211, "name": "Blood Sucker Plant Seed", "amount": 2 }
+    ]
+  },
+  "eye_cleaner": {
+    "id": 100516,
+    "name": "Eye Cleaner",
+    "craftYield": 1,
+    "materials": [
+      { "id": 1000275, "name": "Beaker", "amount": 1 },
+      { "id": 713, "name": "Empty Bottle", "amount": 10 },
+      { "id": 523, "name": "Holy Water", "amount": 5 },
+      { "id": 511, "name": "Green Herb", "amount": 3 },
+      { "id": 509, "name": "White Herb", "amount": 3 }
+    ]
+  },
+  "ear_cleaner": {
+    "id": 100517,
+    "name": "Ear Cleaner",
+    "craftYield": 1,
+    "materials": [
+      { "id": 1000275, "name": "Beaker", "amount": 1 },
+      { "id": 713, "name": "Empty Bottle", "amount": 10 },
+      { "id": 523, "name": "Holy Water", "amount": 5 },
+      { "id": 511, "name": "Green Herb", "amount": 3 },
+      { "id": 510, "name": "Blue Herb", "amount": 3 }
+    ]
+  },
+  "lucky_water": {
+    "id": 100520,
+    "name": "Lucky Water",
+    "craftYield": 1,
+    "materials": [
+      { "id": 1000275, "name": "Beaker", "amount": 1 },
+      { "id": 713, "name": "Empty Bottle", "amount": 10 },
+      { "id": 523, "name": "Holy Water", "amount": 5 },
+      { "id": 511, "name": "Green Herb", "amount": 3 },
+      { "id": 705, "name": "Clover", "amount": 10 }
+    ]
+  },
+  "tonic": {
+    "id": 100518,
+    "name": "Tonic",
+    "craftYield": 1,
+    "materials": [
+      { "id": 1000275, "name": "Beaker", "amount": 1 },
+      { "id": 713, "name": "Empty Bottle", "amount": 10 },
+      { "id": 523, "name": "Holy Water", "amount": 5 },
+      { "id": 607, "name": "Yggdrasil Berry", "amount": 2 },
+      { "id": 526, "name": "Royal Jelly", "amount": 3 }
+    ]
+  },
+  "compressed_fire_extinguisher": {
+    "id": 100519,
+    "name": "Compressed Fire Extinguisher",
+    "craftYield": 1,
+    "materials": [
+      { "id": 1000275, "name": "Beaker", "amount": 1 },
+      { "id": 713, "name": "Empty Bottle", "amount": 10 },
+      { "id": 523, "name": "Holy Water", "amount": 5 },
+      { "id": 991, "name": "Crystal Blue", "amount": 5 },
+      { "id": 998, "name": "Iron", "amount": 3 }
+    ]
+  },
+  "strong_antidote": {
+    "id": 100521,
+    "name": "Strong Antidote",
+    "craftYield": 1,
+    "materials": [
+      { "id": 1000275, "name": "Beaker", "amount": 1 },
+      { "id": 713, "name": "Empty Bottle", "amount": 10 },
+      { "id": 523, "name": "Holy Water", "amount": 5 },
+      { "id": 511, "name": "Green Herb", "amount": 10 },
+      { "id": 678, "name": "Poison Bottle", "amount": 3 }
+    ]
+  },
+  "high_calorie_chocolate": {
+    "id": 100522,
+    "name": "High Calorie Chocolate",
+    "craftYield": 1,
+    "materials": [
+      { "id": 1000275, "name": "Beaker", "amount": 1 },
+      { "id": 713, "name": "Empty Bottle", "amount": 10 },
+      { "id": 526, "name": "Royal Jelly", "amount": 3 },
+      { "id": 7182, "name": "Cacao", "amount": 3 },
+      { "id": 608, "name": "Yggdrasil Seed", "amount": 3 }
+    ]
+  },
+  "refined_holy_water": {
+    "id": 100523,
+    "name": "Refined Holy Water",
+    "craftYield": 1,
+    "materials": [
+      { "id": 1000275, "name": "Beaker", "amount": 1 },
+      { "id": 713, "name": "Empty Bottle", "amount": 10 },
+      { "id": 526, "name": "Royal Jelly", "amount": 3 },
+      { "id": 523, "name": "Holy Water", "amount": 10 }
+    ]
+  },
+    "machine_capsule": {
+    "id": 1000289,
+    "name": "Machine Capsule",
+    "craftYield": 1,
+    "materials": [
+      { "id": 612, "name": "Mini Furnace", "amount": 5 },
+      { "id": 615, "name": "Oridecon Hammer", "amount": 5 },
+      { "id": 6146, "name": "Magic Gear Fuel", "amount": 50 }
+    ]
+  },
+  "abr_capsule": {
+    "id": 1000290,
+    "name": "ABR Capsule",
+    "craftYield": 1,
+    "materials": [
+      { "id": 612, "name": "Mini Furnace", "amount": 5 },
+      { "id": 615, "name": "Oridecon Hammer", "amount": 5 },
+      { "id": 6146, "name": "Magic Gear Fuel", "amount": 75 }
+    ]
+  },
+  "holy_water": {
+    "id": 523,
+    "name": "Holy Water",
+    "craftYield": 1,
+    "materials": [
+      { "id": 713, "name": "Empty Bottle", "amount": 1 }
+    ]
+  },
+  "ancilla": {
+    "id": 12333,
+    "name": "Ancilla",
+    "craftYield": 1,
+    "materials": [
+      { "id": 717, "name": "Blue Gemstone", "amount": 1 }
+    ]
+  },
+  "antidote": {
+    "id": 6128,
+    "name": "Antidote",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 511, "name": "Green Herb", "amount": 2 },
+      { "id": 510, "name": "Blue Herb", "amount": 1 },
+      { "id": 509, "name": "White Herb", "amount": 1 }
+    ]
+  },
+  "magic_mushroom": {
+    "id": 12723,
+    "name": "Magic Mushroom",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 7033, "name": "Poison Spore", "amount": 10 },
+      { "id": 7934, "name": "Poison Herb Makulata", "amount": 1 }
+    ]
+  },
+  "pyrexia": {
+    "id": 12722,
+    "name": "Pyrexia",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 7003, "name": "Anolian Skin", "amount": 20 },
+      { "id": 7933, "name": "Poison Herb Rantana", "amount": 1 }
+    ]
+  },
+  "paralysis": {
+    "id": 12717,
+    "name": "Paralysis",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 7155, "name": "Poisonous Toad Skin", "amount": 20 },
+      { "id": 7937, "name": "Poison Herb Amoena", "amount": 1 }
+    ]
+  },
+  "death_hurt": {
+    "id": 12720,
+    "name": "Death Hurt",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 957, "name": "Decayed Nail", "amount": 25 },
+      { "id": 7935, "name": "Poison Herb Seratum", "amount": 1 }
+    ]
+  },
+  "oblivion_curse": {
+    "id": 12719,
+    "name": "Oblivion Curse",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 950, "name": "Heart of Mermaid", "amount": 10 },
+      { "id": 709, "name": "Izidor", "amount": 1 }
+    ]
+  },
+  "venom_bleed": {
+    "id": 12724,
+    "name": "Venom Bleed",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 7565, "name": "Sticky Poison", "amount": 10 },
+      { "id": 709, "name": "Izidor", "amount": 1 }
+    ]
+  },
+  "toxin": {
+    "id": 12721,
+    "name": "Toxin",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 7565, "name": "Sticky Poison", "amount": 10 },
+      { "id": 7932, "name": "Poison Herb Nerium", "amount": 1 }
+    ]
+  },
+  "leech_end": {
+    "id": 12718,
+    "name": "Leech End",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7134, "name": "Medicine Bowl", "amount": 1 },
+      { "id": 7936, "name": "Poison Herb Scopolia", "amount": 1 },
+      { "id": 7932, "name": "Poison Herb Nerium", "amount": 1 }
+    ]
+  },
+  "poison_bottle": {
+    "id": 678,
+    "name": "Poison Bottle",
+    "craftYield": 1,
+    "materials": [
+      { "id": 713, "name": "Empty Bottle", "amount": 1 },
+      { "id": 657, "name": "Berserk Potion", "amount": 1 },
+      { "id": 7033, "name": "Poison Spore", "amount": 1 },
+      { "id": 952, "name": "Cactus Needle", "amount": 1 },
+      { "id": 939, "name": "Bee Sting", "amount": 1 },
+      { "id": 972, "name": "Karvodailnirol", "amount": 1 }
+    ]
+  },
+    "turisus_runestone": {
+    "id": 12731,
+    "name": "Turisus Runestone",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7939, "name": "Elder Branch Pinguicula", "amount": 1 },
+      { "id": 7030, "name": "Claw of Desert Wolf", "amount": 1 },
+      { "id": 1034, "name": "Blue Hair", "amount": 1 }
+    ]
+  },
+  "asir_runestone": {
+    "id": 12729,
+    "name": "Asir Runestone",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7938, "name": "Light Granule", "amount": 1 },
+      { "id": 7002, "name": "Ogre Tooth", "amount": 1 }
+    ]
+  },
+  "rhydo_runestone": {
+    "id": 12726,
+    "name": "Rhydo Runestone",
+    "craftYield": 1,
+    "materials": [
+      { "id": 716, "name": "Red Gemstone", "amount": 1 }
+    ]
+  },
+  "pertz_runestone": {
+    "id": 12732,
+    "name": "Pertz Runestone",
+    "craftYield": 1,
+    "materials": [
+      { "id": 1035, "name": "Dragon Canine", "amount": 1 },
+      { "id": 7221, "name": "Tangled Chains", "amount": 1 }
+    ]
+  },
+  "nosiege_runestone": {
+    "id": 12725,
+    "name": "Nosiege Runestone",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7069, "name": "Destroyed Armor", "amount": 1 },
+      { "id": 7099, "name": "Worn-out Magic Scroll", "amount": 1 }
+    ]
+  },
+  "hagalas_runestone": {
+    "id": 12733,
+    "name": "Hagalas Runestone",
+    "craftYield": 1,
+    "materials": [
+      { "id": 1096, "name": "Round Shell", "amount": 1 },
+      { "id": 7123, "name": "Dragon Skin", "amount": 1 }
+    ]
+  },
+  "verkana_runestone": {
+    "id": 12727,
+    "name": "Verkana Runestone",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7210, "name": "Armor Piece of Dullahan", "amount": 1 }
+    ]
+  },
+  "isia_runestone": {
+    "id": 12728,
+    "name": "Isia Runestone",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7097, "name": "Burning Heart", "amount": 1 }
+    ]
+  },
+  "urj_runestone": {
+    "id": 12730,
+    "name": "Urj Runestone",
+    "craftYield": 1,
+    "materials": [
+      { "id": 518, "name": "Honey", "amount": 1 },
+      { "id": 1048, "name": "Horrendous Hair", "amount": 1 }
+    ]
+  },
+  "lux_anima_runestone": {
+    "id": 22540,
+    "name": "Lux Anima Runestone",
+    "craftYield": 1,
+    "materials": [
+      { "id": 7938, "name": "Light Granule", "amount": 1 },
+      { "id": 969, "name": "Gold", "amount": 1 }
+    ]
+  }
+}

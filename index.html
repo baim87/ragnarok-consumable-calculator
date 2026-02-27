@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MuhRO Consumable Calculator</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">    
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+
+    <style>
+        :root {
+            --primary-bg: #1a1a2e;
+            --card-bg: #ffffff;
+            --muhro-blue: #0f3460;
+            --muhro-accent: #e94560;
+            --text-main: #333333;
+            --text-muted: #666666;
+            --border-color: #e1e1e1;
+        }
+
+        body { 
+            /* Use Nunito for the main body text */
+            font-family: 'Nunito', sans-serif; 
+            background-color: var(--primary-bg); 
+            background-image: radial-gradient(circle at top, #16213e, #1a1a2e);
+            color: var(--text-main);
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+
+        .header h1 {
+            /* Use Montserrat for the main title */
+            font-family: 'Montserrat', sans-serif;
+            color: var(--muhro-blue);
+            margin: 0;
+            font-size: 1.6rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-weight: 700;
+        }
+
+        label { 
+            display: block; 
+            /* Use Montserrat for labels to make them pop */
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600; 
+            margin-bottom: 8px; 
+            color: var(--muhro-blue); 
+            font-size: 0.95rem;
+        }
+
+        input { 
+            width: 100%; 
+            padding: 10px 12px; 
+            border: 2px solid var(--border-color); 
+            border-radius: 6px; 
+            box-sizing: border-box; 
+            /* Use Nunito for inputs */
+            font-family: 'Nunito', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            transition: border-color 0.2s;
+        }
+
+        .select2-container--default .select2-selection--single .select2-selection__rendered { 
+            line-height: 40px; 
+            font-family: 'Nunito', sans-serif;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+
+        .app-container {
+            width: 100%;
+            max-width: 550px;
+        }
+
+        .calculator-card { 
+            background: var(--card-bg); 
+            padding: 30px; 
+            border-radius: 12px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5); 
+        }
+
+        .drop-link {
+            font-size: 0.7rem;
+            color: #ffffff;
+            background-color: var(--muhro-accent);
+            padding: 3px 6px;
+            border-radius: 4px;
+            text-decoration: none;
+            margin-left: 8px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: background-color 0.2s, transform 0.1s;
+            display: inline-block;
+            vertical-align: middle;
+        }
+
+        .drop-link:hover {
+            background-color: #d83550; /* Slightly darker shade on hover */
+            transform: scale(1.05);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        .header h1 {
+            color: var(--muhro-blue);
+            margin: 0;
+            font-size: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .header span {
+            color: var(--muhro-accent);
+            font-weight: 600;
+        }
+
+        .form-group { margin-bottom: 20px; }
+        
+        label { 
+            display: block; 
+            font-weight: 600; 
+            margin-bottom: 8px; 
+            color: var(--muhro-blue); 
+            font-size: 0.95rem;
+        }
+
+        input { 
+            width: 100%; 
+            padding: 10px 12px; 
+            border: 2px solid var(--border-color); 
+            border-radius: 6px; 
+            box-sizing: border-box; 
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            transition: border-color 0.2s;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: var(--muhro-accent);
+        }
+
+        .item-icon {
+            width: 24px;
+            height: 24px;
+            vertical-align: middle;
+            margin-right: 8px;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            background-color: #f4f4f4;
+        }
+        
+        .material-name { 
+            display: flex;
+            align-items: center;
+            flex-grow: 1; 
+            font-weight: 600;
+            color: var(--text-main);
+            font-size: 0.9rem;
+        }
+
+        .material-row { 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            background: #f8f9fa; 
+            padding: 12px 15px; 
+            margin-bottom: 8px; 
+            border-radius: 6px; 
+            border: 1px solid var(--border-color);
+            transition: background 0.2s, transform 0.1s;
+        }
+
+        .material-row:hover {
+            background: #f1f3f5;
+            transform: translateX(2px);
+        }
+
+        .material-name { 
+            flex-grow: 1; 
+            font-weight: 600;
+            color: var(--text-main);
+            font-size: 0.9rem;
+        }
+
+        .material-base {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            font-weight: 400;
+            margin-left: 5px;
+        }
+
+        .material-input { width: 110px; }
+        
+        .material-input input {
+            text-align: right;
+            padding: 8px;
+            color: var(--muhro-blue);
+            font-weight: 600;
+        }
+
+        hr { border: 0; border-top: 2px dashed var(--border-color); margin: 25px 0; }
+
+        .select2-container--default .select2-selection--single { 
+            height: 44px; 
+            border: 2px solid var(--border-color); 
+            border-radius: 6px; 
+        }
+        .select2-container--default .select2-selection--single .select2-selection__rendered { 
+            line-height: 40px; 
+            font-family: 'Poppins', sans-serif;
+            color: var(--text-main);
+        }
+        .select2-container--default .select2-selection--single .select2-selection__arrow { 
+            height: 42px; 
+        }
+        .select2-container--default.select2-container--open .select2-selection--single {
+            border-color: var(--muhro-blue);
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #a0a0b0;
+            font-size: 0.85rem;
+        }
+        
+        .footer .heart {
+            color: var(--muhro-accent);
+            font-size: 1.1rem;
+            vertical-align: middle;
+        }
+
+        .footer .author {
+            font-weight: 600;
+            color: #ffffff;
+            letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="app-container">
+    <div class="calculator-card">
+        
+        <div class="header">
+            <h1>MuhRO <span>Consumable Calculator</span></h1>
+        </div>
+        
+        <div class="form-group">
+            <label for="itemSelect">What would you like to craft?</label>
+            <select id="itemSelect">
+                <option value="" disabled selected>Loading database...</option>
+            </select>
+        </div>
+
+        <div id="calculatorUI" style="display: none;">
+            <hr>
+            <div class="form-group">
+                <label id="targetLabel">Target Amount</label>
+                <input type="number" id="targetInput" class="calc-input" data-base="1" min="0" placeholder="0">
+            </div>
+
+            <hr>
+            <label>Required Materials (Inventory Override):</label>
+            <div id="materialsContainer">
+                </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        Created with <span class="heart">&hearts;</span> by <span class="author">HolySoul88</span>
+    </div>
+</div>
+
+<script>
+    $(document).ready(function() {
+        let recipes = {}; 
+
+        // 1. Fetch the JSON data
+            $.getJSON("recipes.json", function(data) {
+            recipes = data; 
+            
+            let $select = $('#itemSelect');
+            $select.empty(); 
+            $select.append('<option value="" disabled selected></option>');
+            
+            // Create a temporary array to hold our items for sorting
+            let sortedItems = [];
+            $.each(recipes, function(key, recipeData) {
+                sortedItems.push({
+                    id: key,
+                    name: recipeData.name
+                });
+            });
+
+            // Sort the array alphabetically by name (A-Z)
+            sortedItems.sort(function(a, b) {
+                return a.name.localeCompare(b.name);
+            });
+
+            // Loop through the SORTED array and create dropdown options
+            $.each(sortedItems, function(index, item) {
+                $select.append($('<option>', {
+                    value: item.id,
+                    text: item.name
+                }));
+            });
+
+            // Initialize Select2
+            $select.select2({
+                placeholder: "Search for a consumable...",
+                allowClear: true,
+                width: '100%' 
+            });
+
+        }).fail(function() {
+            $('#itemSelect').empty().append('<option value="" disabled selected>Error: Cannot load recipes.json</option>');
+        });
+
+        // 2. Handle Item Selection
+ $('#itemSelect').on('change', function() {
+            let itemId = $(this).val();
+            
+            if (!itemId) {
+                $('#calculatorUI').slideUp();
+                return;
+            }
+
+            let recipe = recipes[itemId]; 
+            
+            if (recipe) {
+                // --- Target Item Link & Icon ---
+                let targetDbLink = `https://flux.muhro.eu/?module=item&action=view&id=${recipe.id}`;
+                let targetIconUrl = `https://flux.muhro.eu/data/zrenderer_cache/item%2Ficon%2F${recipe.id}.png`;
+                
+                $('#targetLabel').html(`
+                    Target Yield: 
+                    <img src="${targetIconUrl}" class="item-icon" onerror="this.style.display='none'">
+                    <a href="${targetDbLink}" target="_blank" title="View in MuhRO Database" style="color: var(--muhro-accent); text-decoration: none; border-bottom: 1px dashed var(--muhro-accent); transition: opacity 0.2s;">
+                        ${recipe.name}
+                    </a>
+                `);
+                
+                $('#targetInput').val(0);
+                $('#materialsContainer').empty();
+                
+                // --- Materials Loop & Icons ---
+                $.each(recipe.materials, function(index, material) {
+                    let matDbLink = `https://flux.muhro.eu/?module=item&action=view&id=${material.id}`;
+                    let matIconUrl = `https://flux.muhro.eu/data/zrenderer_cache/item%2Ficon%2F${material.id}.png`;
+                    
+                    let html = `
+                        <div class="material-row">
+                            <div class="material-name">
+                                <img src="${matIconUrl}" class="item-icon" onerror="this.style.display='none'">
+                                <a href="${matDbLink}" target="_blank" title="View in MuhRO Database" style="color: var(--muhro-blue); text-decoration: none; font-weight: 700; border-bottom: 1px dashed var(--muhro-blue); transition: opacity 0.2s;">
+                                    ${material.name}
+                                </a> 
+                                <span class="material-base" style="margin-left: 5px;">(x${material.amount})</span>
+                            </div>
+                            <div class="material-input">
+                                <input type="number" class="calc-input material-field" 
+                                       data-base="${material.amount}" min="0" placeholder="0">
+                            </div>
+                        </div>
+                    `;
+                    $('#materialsContainer').append(html);
+                });
+                
+                $('#calculatorUI').slideDown();
+            }
+        });
+
+        // 3. The Core Algorithm
+        $(document).on('input', '.calc-input', function() {
+            let $this = $(this);
+            let inputValue = parseFloat($this.val()) || 0;
+            let baseQty = parseFloat($this.data('base'));
+            
+            let multiplier = Math.floor(inputValue / baseQty);
+            
+            $('.calc-input').not(this).each(function() {
+                let thisBaseQty = parseFloat($(this).data('base'));
+                let requiredAmount = multiplier * thisBaseQty;
+                
+                $(this).val(multiplier >= 0 ? requiredAmount : 0);
+            });
+        });
+    });
+</script>
+
+</body>
+</html>
