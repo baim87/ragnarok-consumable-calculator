@@ -13,7 +13,7 @@
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
     <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
-    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" type="image/x-icon" href="./favicon.ico" />
 
     <style>
         :root {
@@ -240,7 +240,31 @@
             border-color: var(--muhro-blue);
         }
 
-        /* Footer */
+        .other-tools {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px dashed var(--border-color);
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .other-tools a {
+            display: inline-block;
+            margin-top: 8px;
+            color: var(--muhro-blue);
+            text-decoration: none;
+            font-weight: 700;
+            font-family: 'Montserrat', sans-serif;
+            border-bottom: 1px dashed var(--muhro-blue);
+            transition: color 0.2s, border-color 0.2s;
+        }
+
+        .other-tools a:hover {
+            color: var(--muhro-accent);
+            border-color: var(--muhro-accent);
+        }
+        
         .footer {
             text-align: center;
             margin-top: 20px;
@@ -288,6 +312,12 @@
             <label>Required Materials (Inventory Override):</label>
             <div id="materialsContainer">
                 </div>
+
+        <div class="other-tools">
+            Check out my other tool:<br>
+            <a href="https://baim87.github.io/ragnarok-refinement-calculator/" target="_blank">Refinement Calculator</a>
+        </div>
+
         </div>
     </div>
 
