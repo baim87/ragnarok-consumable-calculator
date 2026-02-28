@@ -5,15 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MuhRO Consumable Calculator</title>
 
+    <link rel="canonical" href="https://baim87.github.io/ragnarok-refinement-calculator/">
     <meta name="description" content="MuhRO Consumable Calculator helps Ragnarok Online players calculate and manage consumable usage efficiently.">
     <meta name="keywords" content="Ragnarok Online, MuhRO, consumable calculator, potions, food, buffs, gaming tools">
     <meta name="author" content="HolySoul88">
+    <link rel="icon" type="image/x-icon" href="./favicon.ico" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
     
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">    
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
     <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
-    <link rel="icon" type="image/x-icon" href="./favicon.ico" />
 
     <style>
         :root {
@@ -27,7 +29,6 @@
         }
 
         body { 
-            /* Use Nunito for the main body text */
             font-family: 'Nunito', sans-serif; 
             background-color: var(--primary-bg); 
             background-image: radial-gradient(circle at top, #16213e, #1a1a2e);
@@ -39,47 +40,6 @@
             align-items: center;
             min-height: 100vh;
             box-sizing: border-box;
-        }
-
-        .header h1 {
-            /* Use Montserrat for the main title */
-            font-family: 'Montserrat', sans-serif;
-            color: var(--muhro-blue);
-            margin: 0;
-            font-size: 1.6rem;
-            text-transform: uppercase;
-            letter-spacing: 1.5px;
-            font-weight: 700;
-        }
-
-        label { 
-            display: block; 
-            /* Use Montserrat for labels to make them pop */
-            font-family: 'Montserrat', sans-serif;
-            font-weight: 600; 
-            margin-bottom: 8px; 
-            color: var(--muhro-blue); 
-            font-size: 0.95rem;
-        }
-
-        input { 
-            width: 100%; 
-            padding: 10px 12px; 
-            border: 2px solid var(--border-color); 
-            border-radius: 6px; 
-            box-sizing: border-box; 
-            /* Use Nunito for inputs */
-            font-family: 'Nunito', sans-serif;
-            font-size: 1rem;
-            font-weight: 600;
-            transition: border-color 0.2s;
-        }
-
-        .select2-container--default .select2-selection--single .select2-selection__rendered { 
-            line-height: 40px; 
-            font-family: 'Nunito', sans-serif;
-            font-weight: 600;
-            color: var(--text-main);
         }
 
         .app-container {
@@ -94,28 +54,6 @@
             box-shadow: 0 10px 30px rgba(0,0,0,0.5); 
         }
 
-        .drop-link {
-            font-size: 0.7rem;
-            color: #ffffff;
-            background-color: var(--muhro-accent);
-            padding: 3px 6px;
-            border-radius: 4px;
-            text-decoration: none;
-            margin-left: 8px;
-            font-family: 'Montserrat', sans-serif;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-            transition: background-color 0.2s, transform 0.1s;
-            display: inline-block;
-            vertical-align: middle;
-        }
-
-        .drop-link:hover {
-            background-color: #d83550; /* Slightly darker shade on hover */
-            transform: scale(1.05);
-        }
-
         .header {
             text-align: center;
             margin-bottom: 25px;
@@ -124,11 +62,13 @@
         }
 
         .header h1 {
+            font-family: 'Montserrat', sans-serif;
             color: var(--muhro-blue);
             margin: 0;
-            font-size: 1.5rem;
+            font-size: 1.6rem;
             text-transform: uppercase;
-            letter-spacing: 1px;
+            letter-spacing: 1.5px;
+            font-weight: 700;
         }
 
         .header span {
@@ -136,10 +76,25 @@
             font-weight: 600;
         }
 
+        /* --- Modal Link --- */
+        .help-link {
+            display: inline-block;
+            margin-top: 5px;
+            font-size: 0.85rem;
+            color: var(--muhro-accent);
+            text-decoration: none;
+            border-bottom: 1px dashed var(--muhro-accent);
+            transition: opacity 0.2s;
+            cursor: pointer;
+        }
+
+        .help-link:hover { opacity: 0.7; }
+
         .form-group { margin-bottom: 20px; }
         
         label { 
             display: block; 
+            font-family: 'Montserrat', sans-serif;
             font-weight: 600; 
             margin-bottom: 8px; 
             color: var(--muhro-blue); 
@@ -152,33 +107,15 @@
             border: 2px solid var(--border-color); 
             border-radius: 6px; 
             box-sizing: border-box; 
-            font-family: 'Poppins', sans-serif;
+            font-family: 'Nunito', sans-serif;
             font-size: 1rem;
+            font-weight: 600;
             transition: border-color 0.2s;
         }
 
         input:focus {
             outline: none;
             border-color: var(--muhro-accent);
-        }
-
-        .item-icon {
-            width: 24px;
-            height: 24px;
-            vertical-align: middle;
-            margin-right: 8px;
-            border: 1px solid var(--border-color);
-            border-radius: 4px;
-            background-color: #f4f4f4;
-        }
-        
-        .material-name { 
-            display: flex;
-            align-items: center;
-            flex-grow: 1; 
-            font-weight: 600;
-            color: var(--text-main);
-            font-size: 0.9rem;
         }
 
         .material-row { 
@@ -198,7 +135,19 @@
             transform: translateX(2px);
         }
 
+        .item-icon {
+            width: 24px;
+            height: 24px;
+            vertical-align: middle;
+            margin-right: 8px;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            background-color: #f4f4f4;
+        }
+        
         .material-name { 
+            display: flex;
+            align-items: center;
             flex-grow: 1; 
             font-weight: 600;
             color: var(--text-main);
@@ -223,6 +172,7 @@
 
         hr { border: 0; border-top: 2px dashed var(--border-color); margin: 25px 0; }
 
+        /* Select2 Customization */
         .select2-container--default .select2-selection--single { 
             height: 44px; 
             border: 2px solid var(--border-color); 
@@ -230,7 +180,8 @@
         }
         .select2-container--default .select2-selection--single .select2-selection__rendered { 
             line-height: 40px; 
-            font-family: 'Poppins', sans-serif;
+            font-family: 'Nunito', sans-serif;
+            font-weight: 600;
             color: var(--text-main);
         }
         .select2-container--default .select2-selection--single .select2-selection__arrow { 
@@ -240,6 +191,7 @@
             border-color: var(--muhro-blue);
         }
 
+        /* --- Other Tools --- */
         .other-tools {
             text-align: center;
             margin-top: 30px;
@@ -264,7 +216,8 @@
             color: var(--muhro-accent);
             border-color: var(--muhro-accent);
         }
-        
+
+        /* --- Footer --- */
         .footer {
             text-align: center;
             margin-top: 20px;
@@ -283,7 +236,104 @@
             color: #ffffff;
             letter-spacing: 0.5px;
         }
+
+        /* --- Modal Styles --- */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(15, 52, 96, 0.7);
+            backdrop-filter: blur(4px);
+        }
+
+        .modal-content {
+            background-color: var(--card-bg);
+            margin: 10% auto;
+            padding: 30px;
+            border-radius: 12px;
+            width: 90%;
+            max-width: 500px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+            position: relative;
+            animation: modalSlideIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        @keyframes modalSlideIn {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            color: var(--text-muted);
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: color 0.2s;
+        }
+
+        .modal-close:hover {
+            color: var(--muhro-accent);
+        }
+
+        .modal-title {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--muhro-blue);
+            margin-top: 0;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 15px;
+            font-size: 1.4rem;
+        }
+
+        .modal-body {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: var(--text-main);
+            max-height: 60vh;
+            overflow-y: auto;
+            padding-right: 10px;
+        }
+
+        /* Custom Scrollbar for the Modal */
+        .modal-body::-webkit-scrollbar {
+            width: 6px;
+        }
+        .modal-body::-webkit-scrollbar-track {
+            background: #f1f1f1; 
+            border-radius: 4px;
+        }
+        .modal-body::-webkit-scrollbar-thumb {
+            background: #ccc; 
+            border-radius: 4px;
+        }
+        .modal-body::-webkit-scrollbar-thumb:hover {
+            background: var(--muhro-accent); 
+        }
+
+        .modal-body p { margin-bottom: 15px; }
+        .modal-body h4 { color: var(--muhro-accent); margin-bottom: 5px; margin-top: 20px; font-family: 'Montserrat', sans-serif; }
     </style>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "MuhRO Refinement Calculator",
+        "url": "https://baim87.github.io/ragnarok-refinement-calculator/",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Web",
+        "description": "Calculate your Ragnarok Online (MuhRO) item refinements quickly and accurately. Easy-to-use refinement calculator for weapons, armor, and accessories.",
+        "creator": {
+            "@type": "Person",
+            "name": "HolySoul88"
+        }
+    }
+    </script>
 </head>
 <body>
 
@@ -291,7 +341,8 @@
     <div class="calculator-card">
         
         <div class="header">
-            <h1>MuhRO <span>Consumable Calculator</span></h1>
+            <h1>MuhRO <span>Consumables</span></h1>
+            <a class="help-link" id="openHelpModal">How to use this calculator?</a>
         </div>
         
         <div class="form-group">
@@ -312,12 +363,11 @@
             <label>Required Materials (Inventory Override):</label>
             <div id="materialsContainer">
                 </div>
-
-        <div class="other-tools">
-            Check out my other tool:<br>
-            <a href="https://baim87.github.io/ragnarok-refinement-calculator/" target="_blank">Refinement Calculator</a>
         </div>
 
+        <div class="other-tools">
+            Check out my other tools:<br>
+            <a href="https://baim87.github.io/ragnarok-refinement-calculator/" target="_blank">Refinement Calculator</a>
         </div>
     </div>
 
@@ -326,19 +376,55 @@
     </div>
 </div>
 
+<div id="helpModal" class="modal-overlay">
+    <div class="modal-content">
+        <span class="modal-close" id="closeHelpModal">&times;</span>
+        <h2 class="modal-title">How to Use the Calculator</h2>
+        <div class="modal-body">
+            <p>This dynamic calculator is designed to work in two ways simultaneously. You don't need to click any buttons—just type numbers into the boxes!</p>
+            
+            <h4>Method A: "I know what I want to make"</h4>
+            <p>Simply type the number of potions or items you want to create into the <strong>Target Amount</strong> box at the top. The calculator will instantly tell you exactly how many materials you need to buy or farm.</p>
+
+            <h4>Method B: "I know what materials I have"</h4>
+            <p>If you already have a bunch of materials in your storage (e.g., you farmed 500 Empty Test Tubes), type that number directly into the <strong>Empty Test Tube</strong> box! The app will instantly calculate the maximum number of potions you can make, and tell you exactly how many of the <em>other</em> materials you need to complete the recipe.</p>
+
+            <h4>Database Links</h4>
+            <p>Every item name is clickable! Clicking an item or material name will open its official MuhRO Database page in a new tab so you can quickly check vendor prices or monster drops.</p>
+        </div>
+    </div>
+</div>
+
 <script>
     $(document).ready(function() {
+        // --- Modal Event Listeners ---
+        $('#openHelpModal').on('click', function(e) {
+            e.preventDefault();
+            $('#helpModal').fadeIn(200);
+        });
+
+        $('#closeHelpModal').on('click', function() {
+            $('#helpModal').fadeOut(200);
+        });
+
+        $(window).on('click', function(e) {
+            if ($(e.target).is('#helpModal')) {
+                $('#helpModal').fadeOut(200);
+            }
+        });
+        // -----------------------------
+
         let recipes = {}; 
 
         // 1. Fetch the JSON data
-            $.getJSON("recipes.json", function(data) {
+        $.getJSON("recipes.json", function(data) {
             recipes = data; 
             
             let $select = $('#itemSelect');
             $select.empty(); 
             $select.append('<option value="" disabled selected></option>');
             
-            // Create a temporary array to hold our items for sorting
+            // Temporary array for sorting A-Z
             let sortedItems = [];
             $.each(recipes, function(key, recipeData) {
                 sortedItems.push({
@@ -347,12 +433,10 @@
                 });
             });
 
-            // Sort the array alphabetically by name (A-Z)
             sortedItems.sort(function(a, b) {
                 return a.name.localeCompare(b.name);
             });
 
-            // Loop through the SORTED array and create dropdown options
             $.each(sortedItems, function(index, item) {
                 $select.append($('<option>', {
                     value: item.id,
@@ -372,7 +456,7 @@
         });
 
         // 2. Handle Item Selection
- $('#itemSelect').on('change', function() {
+        $('#itemSelect').on('change', function() {
             let itemId = $(this).val();
             
             if (!itemId) {
@@ -380,10 +464,10 @@
                 return;
             }
 
-            let recipe = recipes[itemId]; 
+            let recipe = recipes[itemId];
             
             if (recipe) {
-                // --- Target Item Link & Icon ---
+                // Target Item Link & Icon
                 let targetDbLink = `https://flux.muhro.eu/?module=item&action=view&id=${recipe.id}`;
                 let targetIconUrl = `https://flux.muhro.eu/data/zrenderer_cache/item%2Ficon%2F${recipe.id}.png`;
                 
@@ -398,7 +482,7 @@
                 $('#targetInput').val(0);
                 $('#materialsContainer').empty();
                 
-                // --- Materials Loop & Icons ---
+                // Materials Loop & Icons
                 $.each(recipe.materials, function(index, material) {
                     let matDbLink = `https://flux.muhro.eu/?module=item&action=view&id=${material.id}`;
                     let matIconUrl = `https://flux.muhro.eu/data/zrenderer_cache/item%2Ficon%2F${material.id}.png`;
@@ -425,7 +509,7 @@
             }
         });
 
-        // 3. The Core Algorithm
+        // 3. The Core Algorithm (Two-way binding)
         $(document).on('input', '.calc-input', function() {
             let $this = $(this);
             let inputValue = parseFloat($this.val()) || 0;
